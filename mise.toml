@@ -1,0 +1,9 @@
+[tools]
+bun = "latest"
+node = "24"
+
+[tasks]
+dev = "bun run dev"
+build = "bun run build"
+start = "bun run start"
+lint = "bun run lint"
